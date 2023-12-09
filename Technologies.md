@@ -1,3 +1,5 @@
+
+***
 Requirements:
 - apache server version 8.1
 - MariaDB
@@ -12,7 +14,7 @@ How to start:
 - download and install XAMPP
 - start apache server and database
 - open command line/terminal and go to traget folder
-- type php artisan serv end click [ENTER]
+- type `php artisan serv`end click `[ENTER]`
 
 ***
 
