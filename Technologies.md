@@ -19,4 +19,4 @@ How to start:
 ***
 
 Know issues:
-In some configurations, the server may not start, or start with errors. In this case you should check the PHP version, if it is lower, you should update it. If, despite a compatible version, the application still does not start, delete the Vendor folder.
+In some configurations, the server may not start, or start with errors. In this case you should check the PHP version, if it is lower, you should update it. If, despite a compatible version, the application still does not start, delete the `vendor` folder.
